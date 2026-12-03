@@ -2,8 +2,6 @@
 
 在 DeepSeek Harness 对话里说一句「画一只骑单车的鹈鹕」，图片直接出现在对话里。拿张图说「把背景换成白色」就能改图，不用先存文件。
 
-![示例：对话里生成的鹈鹕骑单车](docs/example.jpg)
-
 ```bash
 dsh plugin --profile desktop add dsh-imagen
 ```
